@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.png" width="120" alt="Invited logo"></p>
+<p align="center"><img src="assets/banner.gif" width="100%" alt="The Invited logo over a sky of drifting clouds"></p>
 
 # Invited
 
