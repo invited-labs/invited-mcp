@@ -57,9 +57,30 @@ Or add it to `~/.kiro/settings/mcp.json`:
 
 This repository is also a Kiro power (`plugin.json`, `mcp.json` and `dev.kiro/`). To install it, open Powers in Kiro, choose Add Custom Power, then Import power from GitHub, and enter `https://github.com/invited-labs/invited-mcp`.
 
-**Claude and ChatGPT**: Invited is listed in [Claude's directory](https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ) and in ChatGPT's plugin directory.
+**Claude and ChatGPT**: Invited is listed in [Claude's directory](https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ) and in [ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad28dc7ae04819198719af470f2f599).
 
 **The `invited` command** sets up Codex CLI, Cursor, Gemini CLI and Claude Code for you: `npx @invitedlabs/cli connect <client>`. Full steps: [invited.you/mcp-and-cli](https://invited.you/mcp-and-cli).
+
+## Where Invited is listed
+
+### Plugins and connectors
+
+| App | Listing |
+| --- | --- |
+| ChatGPT | [Invited in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad28dc7ae04819198719af470f2f599) |
+| Claude | [Invited in Claude's directory](https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ) |
+| Gemini CLI | [Invited in the Gemini CLI extensions gallery](https://geminicli.com/extensions/?name=invited-labsinvited-mcp) |
+| Kiro | This repository is a Kiro power. Install steps are under [Connect](#connect). |
+
+### MCP registries and directories
+
+| Directory | Listing |
+| --- | --- |
+| Official MCP Registry | `you.invited/invited` ([registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=you.invited/invited)) |
+| Glama | [glama.ai/mcp/connectors/you.invited/invited](https://glama.ai/mcp/connectors/you.invited/invited) [![Invited MCP connector on Glama](https://glama.ai/mcp/connectors/you.invited/invited/badges/score.svg)](https://glama.ai/mcp/connectors/you.invited/invited) |
+| mcptry | [mcptry.com/servers/you.invited/invited](https://mcptry.com/servers/you.invited/invited) [![mcptry](https://mcptry.com/badge/you.invited/invited)](https://mcptry.com/servers/you.invited/invited) |
+| MCP Server Spot | [mcpserverspot.com/servers/invited](https://mcpserverspot.com/servers/invited) |
+| TensorBlock awesome-mcp-servers | [Knowledge Management & Memory](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md) |
 
 ## Tools
 
