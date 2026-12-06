@@ -63,24 +63,47 @@ This repository is also a Kiro power (`plugin.json`, `mcp.json` and `dev.kiro/`)
 
 ## Where Invited is listed
 
+Live means you can find Invited there now. Pending Review means it has been submitted and is waiting for approval. Approved means it has been accepted and appears at the directory's next update.
+
 ### Plugins and connectors
 
-| App | Listing |
-| --- | --- |
-| ChatGPT | [Invited in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad28dc7ae04819198719af470f2f599) |
-| Claude | [Invited in Claude's directory](https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ) |
-| Gemini CLI | [Invited in the Gemini CLI extensions gallery](https://geminicli.com/extensions/?name=invited-labsinvited-mcp) |
-| Kiro | This repository is a Kiro power. Install steps are under [Connect](#connect). |
+| App | Status | Listing |
+| --- | --- | --- |
+| ChatGPT | Live | [Invited in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad28dc7ae04819198719af470f2f599) |
+| Claude | Live | [Invited in Claude's directory](https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ) |
+| Gemini CLI | Live | [Invited in the Gemini CLI extensions gallery](https://geminicli.com/extensions/?name=invited-labsinvited-mcp) |
+| Kiro | Pending Review | Submitted to Kiro's powers registry. This repository is already a Kiro power: install steps are under [Connect](#connect). |
+| Grok (xAI marketplace) | Pending Review | |
+| Perplexity | Pending Review | |
+| Muse (Meta) | Pending Review | |
+| Gemini app (Connected Apps) | Pending Review | |
+| GitHub MCP Registry (VS Code and Copilot) | Pending Review | |
+| Docker MCP Catalog | Pending Review | [docker/mcp-registry#8317](https://github.com/docker/mcp-registry/pull/8317) |
+| Cline MCP Marketplace | Pending Review | [cline/mcp-marketplace#4497](https://github.com/cline/mcp-marketplace/issues/4497) |
+| Kilo Marketplace | Pending Review | [Kilo-Org/kilo-marketplace#993](https://github.com/Kilo-Org/kilo-marketplace/pull/993) |
+| Raycast (Model Context Protocol Registry extension) | Pending Review | [raycast/extensions#34501](https://github.com/raycast/extensions/pull/34501) |
+| Composio | Pending Review | |
+| Treg | Pending Review | [superdesigndev/treg#2310](https://github.com/superdesigndev/treg/pull/2310) |
 
 ### MCP registries and directories
 
-| Directory | Listing |
-| --- | --- |
-| Official MCP Registry | `you.invited/invited` ([registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=you.invited/invited)) |
-| Glama | [glama.ai/mcp/connectors/you.invited/invited](https://glama.ai/mcp/connectors/you.invited/invited) [![Invited MCP connector on Glama](https://glama.ai/mcp/connectors/you.invited/invited/badges/score.svg)](https://glama.ai/mcp/connectors/you.invited/invited) |
-| mcptry | [mcptry.com/servers/you.invited/invited](https://mcptry.com/servers/you.invited/invited) [![mcptry](https://mcptry.com/badge/you.invited/invited)](https://mcptry.com/servers/you.invited/invited) |
-| MCP Server Spot | [mcpserverspot.com/servers/invited](https://mcpserverspot.com/servers/invited) |
-| TensorBlock awesome-mcp-servers | [Knowledge Management & Memory](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md) |
+| Directory | Status | Listing |
+| --- | --- | --- |
+| Official MCP Registry | Live | `you.invited/invited` ([registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=you.invited/invited)) |
+| Glama | Live | [glama.ai/mcp/connectors/you.invited/invited](https://glama.ai/mcp/connectors/you.invited/invited) [![Invited MCP connector on Glama](https://glama.ai/mcp/connectors/you.invited/invited/badges/score.svg)](https://glama.ai/mcp/connectors/you.invited/invited) |
+| mcptry | Live | [mcptry.com/servers/you.invited/invited](https://mcptry.com/servers/you.invited/invited) [![mcptry](https://mcptry.com/badge/you.invited/invited)](https://mcptry.com/servers/you.invited/invited) |
+| MCP Server Spot | Live | [mcpserverspot.com/servers/invited](https://mcpserverspot.com/servers/invited) |
+| TensorBlock awesome-mcp-servers | Live | [Knowledge Management & Memory](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md) |
+| best-of-mcp-servers | Approved | [tolkonepiu/best-of-mcp-servers#998](https://github.com/tolkonepiu/best-of-mcp-servers/pull/998) |
+| Launch MCP | Pending Review | [launchmcp.co](https://launchmcp.co) |
+| mcpservers.org | Pending Review | [mcpservers.org](https://mcpservers.org) |
+| AgenticSkills | Pending Review | [agenticskills.io](https://agenticskills.io) |
+| MCP Pub | Pending Review | [mcp.pub](https://mcp.pub) |
+| MCP Server Hub | Pending Review | [mcpserverhub.com](https://mcpserverhub.com) |
+| awesome-remote-mcp-servers | Pending Review | [punkpeye/awesome-remote-mcp-servers#7329](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/7329) |
+| mcpHQ awesome-mcp-servers | Pending Review | [mcpHQ/awesome-mcp-servers#1308](https://github.com/mcpHQ/awesome-mcp-servers/pull/1308) |
+| ToolSDK MCP Registry | Pending Review | [toolsdk-ai/toolsdk-mcp-registry#1851](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1851) |
+| ToolHive catalog | Pending Review | [stacklok/toolhive-catalog#2142](https://github.com/stacklok/toolhive-catalog/issues/2142) |
 
 ## Tools
 
