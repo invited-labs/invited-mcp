@@ -1,4 +1,9 @@
-<p align="center"><img src="assets/banner.gif" width="100%" alt="The Invited logo over a sky of drifting clouds"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.gif">
+    <img src="assets/banner-light.gif" width="100%" alt="The Invited logo over a sky of drifting clouds">
+  </picture>
+</p>
 
 # Invited
 
