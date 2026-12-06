@@ -34,7 +34,7 @@ claude mcp add --transport http invited https://invited.you/mcp
 **Gemini CLI**
 
 ```sh
-gemini extensions install https://github.com/Iconised/invited-mcp
+gemini extensions install https://github.com/invited-labs/invited-mcp
 ```
 
 **Claude and ChatGPT**: Invited is listed in [Claude's directory](https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ) and in ChatGPT's plugin directory.

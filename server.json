@@ -3,10 +3,10 @@
   "name": "you.invited/invited",
   "title": "Invited",
   "description": "Your AI profile: connect it to any assistant or agent for answers personalised to you.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://invited.you",
   "repository": {
-    "url": "https://github.com/Iconised/invited-mcp",
+    "url": "https://github.com/invited-labs/invited-mcp",
     "source": "github"
   },
   "icons": [
