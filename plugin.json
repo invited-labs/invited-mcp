@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "invited",
+  "version": "1.0.3",
+  "description": "Your AI profile: connect it to any assistant or agent for answers personalised to you.",
+  "author": {
+    "name": "Invited Labs Ltd",
+    "email": "support@invited.you",
+    "url": "https://invited.you"
+  },
+  "homepage": "https://invited.you/mcp-and-cli",
+  "repository": "https://github.com/invited-labs/invited-mcp",
+  "license": "MIT",
+  "keywords": [
+    "invited",
+    "ai profile",
+    "my profile",
+    "about me",
+    "personal context",
+    "personalization",
+    "personalisation",
+    "portfolio",
+    "resume",
+    "cv",
+    "bio",
+    "my skills"
+  ]
+}

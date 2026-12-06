@@ -45,6 +45,18 @@ Then select **Authenticate** next to `invited` in the MCP Servers panel to log i
 gemini extensions install https://github.com/invited-labs/invited-mcp
 ```
 
+**Kiro**
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=invited&config=%7B%22url%22%3A%22https%3A%2F%2Finvited.you%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Or add it to `~/.kiro/settings/mcp.json`:
+
+```json
+{ "mcpServers": { "invited": { "url": "https://invited.you/mcp" } } }
+```
+
+This repository is also a Kiro power (`plugin.json`, `mcp.json` and `dev.kiro/`). To install it, open Powers in Kiro, choose Add Custom Power, then Import power from GitHub, and enter `https://github.com/invited-labs/invited-mcp`.
+
 **Claude and ChatGPT**: Invited is listed in [Claude's directory](https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ) and in ChatGPT's plugin directory.
 
 **The `invited` command** sets up Codex CLI, Cursor, Gemini CLI and Claude Code for you: `npx @invitedlabs/cli connect <client>`. Full steps: [invited.you/mcp-and-cli](https://invited.you/mcp-and-cli).
