@@ -1,0 +1,76 @@
+<p align="center"><img src="assets/logo.png" width="120" alt="Invited logo"></p>
+
+# Invited
+
+Your AI profile.
+
+Invited is your AI profile that you create once and connect to any assistant or agent to get personalised answers from fragments of information about you. With your profile connected you can: write your resume or CV, plan your next trip, get a workout plan, get outfit ideas, plan your meals, write a bio and much more.
+
+This repository describes Invited's hosted MCP server for directories and MCP clients. The server's code is not in it.
+
+## Connect
+
+| | |
+| --- | --- |
+| Server URL | `https://invited.you/mcp` |
+| Transport | Streamable HTTP |
+| Sign-in | OAuth 2.1 with PKCE. Clients register themselves, by Dynamic Client Registration or a Client ID Metadata Document. |
+| Account | An Invited account, from [invited.you](https://invited.you) |
+
+When you connect, Invited asks you to log in and choose which parts of your profile the assistant can read, and for how long.
+
+**Claude Code**
+
+```sh
+claude mcp add --transport http invited https://invited.you/mcp
+```
+
+**Cursor** (`~/.cursor/mcp.json`)
+
+```json
+{ "mcpServers": { "invited": { "url": "https://invited.you/mcp" } } }
+```
+
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/Iconised/invited-mcp
+```
+
+**Claude and ChatGPT**: Invited is listed in [Claude's directory](https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ) and in ChatGPT's plugin directory.
+
+**The `invited` command** sets up Codex CLI, Cursor, Gemini CLI and Claude Code for you: `npx @invitedlabs/cli connect <client>`. Full steps: [invited.you/mcp-and-cli](https://invited.you/mcp-and-cli).
+
+## Tools
+
+All four tools only read. They return the fragments (single facts, such as a skill, a diet or a clothing size) that you chose to share with that assistant.
+
+| Tool | Returns |
+| --- | --- |
+| `get_identity` | Every fragment you shared with this connection, each with its type, label, section and answer, and when the sharing ends |
+| `search_fragments` | Up to 20 shared fragments that match a few keywords, best match first |
+| `get_fragments` | The shared fragments of the types you name, such as `skill` or `dietaryPreferences` |
+| `private_fragments` | The same as `get_identity`, optionally only some types |
+
+The same fragments are also two resources, `invited://identity` (Markdown) and `invited://identity.json`. A fact you didn't share is absent, and every answer includes the steps to share more in Invited.
+
+## Privacy
+
+- You choose what each assistant reads and for how long. You can change it, or disconnect, in Invited at any time.
+- Health fragments, such as allergies, are shared only if you tick them separately.
+- Each read is recorded in your own Insights in Invited.
+- [Privacy Policy](https://invited.you/legal/privacy) · [Terms](https://invited.you/legal/terms) · [Security](https://invited.you/security)
+
+## Limits
+
+60 calls a minute per connection and per account, and 1,200 a day per account. Over a limit the server answers 429 with a `Retry-After` header.
+
+## Support
+
+[support@invited.you](mailto:support@invited.you) or [invited.you/contact](https://invited.you/contact).
+
+## Licence
+
+The files in this repository are MIT licensed. Invited's service and its code are not covered by that licence.
+
+Invited is made by Invited Labs Ltd, a company registered in England and Wales (company number 17552882).

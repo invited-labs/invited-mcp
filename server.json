@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "you.invited/invited",
+  "title": "Invited",
+  "description": "Your AI profile: connect it to any assistant or agent for answers personalised to you.",
+  "version": "1.0.2",
+  "websiteUrl": "https://invited.you",
+  "repository": {
+    "url": "https://github.com/Iconised/invited-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://invited.you/brand/missing-piece/plugin-logo.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://invited.you/mcp"
+    }
+  ]
+}

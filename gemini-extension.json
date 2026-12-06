@@ -1,0 +1,10 @@
+{
+  "name": "invited",
+  "version": "1.0.2",
+  "description": "Your AI profile: connect it to any assistant or agent for answers personalised to you.",
+  "mcpServers": {
+    "invited": {
+      "httpUrl": "https://invited.you/mcp"
+    }
+  }
+}
