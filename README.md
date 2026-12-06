@@ -25,6 +25,14 @@ When you connect, Invited asks you to log in and choose which parts of your prof
 claude mcp add --transport http invited https://invited.you/mcp
 ```
 
+**Cline** (`cline_mcp_settings.json`, from MCP Servers > Configure > Configure MCP Servers)
+
+```json
+{ "mcpServers": { "invited": { "type": "streamableHttp", "url": "https://invited.you/mcp" } } }
+```
+
+Then select **Authenticate** next to `invited` in the MCP Servers panel to log in. With the Cline CLI, run `cline mcp add invited https://invited.you/mcp --transport http`, then `cline mcp` and choose Authorize OAuth.
+
 **Cursor** (`~/.cursor/mcp.json`)
 
 ```json
