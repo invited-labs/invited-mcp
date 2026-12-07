@@ -99,6 +99,7 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | mcptry | Live | [mcptry.com/servers/you.invited/invited](https://mcptry.com/servers/you.invited/invited) [![mcptry](https://mcptry.com/badge/you.invited/invited)](https://mcptry.com/servers/you.invited/invited) |
 | MCP Server Spot | Live | [mcpserverspot.com/servers/invited](https://mcpserverspot.com/servers/invited) |
 | TensorBlock awesome-mcp-servers | Live | [Knowledge Management & Memory](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md) |
+| ToolSDK MCP Registry | Live | [`@toolsdk-remote/invited`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/knowledge-memory/invited.json) |
 | best-of-mcp-servers | Approved | [tolkonepiu/best-of-mcp-servers#998](https://github.com/tolkonepiu/best-of-mcp-servers/pull/998) |
 | Launch MCP | Pending Review | [launchmcp.co](https://launchmcp.co) |
 | mcpservers.org | Pending Review | [mcpservers.org](https://mcpservers.org) |
@@ -107,7 +108,6 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | MCP Server Hub | Pending Review | [mcpserverhub.com](https://mcpserverhub.com) |
 | awesome-remote-mcp-servers | Pending Review | [punkpeye/awesome-remote-mcp-servers#7329](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/7329) |
 | mcpHQ awesome-mcp-servers | Pending Review | [mcpHQ/awesome-mcp-servers#1308](https://github.com/mcpHQ/awesome-mcp-servers/pull/1308) |
-| ToolSDK MCP Registry | Pending Review | [toolsdk-ai/toolsdk-mcp-registry#1851](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1851) |
 | ToolHive catalog | Pending Review | [stacklok/toolhive-catalog#2142](https://github.com/stacklok/toolhive-catalog/issues/2142) |
 
 ## Tools
