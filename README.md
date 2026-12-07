@@ -82,7 +82,7 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | Perplexity | Pending Review | |
 | Muse (Meta) | Pending Review | |
 | Gemini app (Connected Apps) | Pending Review | |
-| GitHub MCP Registry (VS Code and Copilot) | Pending Review | |
+| GitHub MCP Registry (VS Code and Copilot) | Approved | |
 | Docker MCP Catalog | Pending Review | [docker/mcp-registry#8317](https://github.com/docker/mcp-registry/pull/8317) |
 | Cline MCP Marketplace | Pending Review | [cline/mcp-marketplace#4497](https://github.com/cline/mcp-marketplace/issues/4497) |
 | Kilo Marketplace | Pending Review | [Kilo-Org/kilo-marketplace#993](https://github.com/Kilo-Org/kilo-marketplace/pull/993) |
