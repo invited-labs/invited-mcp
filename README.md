@@ -112,6 +112,7 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | Kilo Marketplace | Pending Review | [Kilo-Org/kilo-marketplace#993](https://github.com/Kilo-Org/kilo-marketplace/pull/993) |
 | Raycast (Model Context Protocol Registry extension) | Pending Review | [raycast/extensions#34501](https://github.com/raycast/extensions/pull/34501) |
 | Composio | Pending Review | |
+| Antigravity Marketplace | Pending Review | Plugin in this repository (`.antigravity-plugin/plugin.json`) |
 | Treg | Pending Review | [superdesigndev/treg#2310](https://github.com/superdesigndev/treg/pull/2310) |
 
 ### MCP registries and directories
