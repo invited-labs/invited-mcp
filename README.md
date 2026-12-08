@@ -133,6 +133,8 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | awesome-remote-mcp-servers | Pending Review | [punkpeye/awesome-remote-mcp-servers#7329](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/7329) |
 | mcpHQ awesome-mcp-servers | Pending Review | [mcpHQ/awesome-mcp-servers#1308](https://github.com/mcpHQ/awesome-mcp-servers/pull/1308) |
 | ToolHive catalog | Pending Review | [stacklok/toolhive-catalog#2142](https://github.com/stacklok/toolhive-catalog/issues/2142) |
+| OpenBot plugin catalog | Pending Review | [nightly-labs/openbot#26723](https://github.com/nightly-labs/openbot/pull/26723) |
+| Rakazo | Pending Review | [rakazo.com](https://rakazo.com) |
 
 ## Tools
 
