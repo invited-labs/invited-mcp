@@ -24,6 +24,14 @@ This repository describes Invited's hosted MCP server for directories and MCP cl
 
 When you connect, Invited asks you to log in and choose which parts of your profile the assistant can read, and for how long.
 
+**Antigravity**
+
+```sh
+agy plugin install https://github.com/invited-labs/invited-mcp
+```
+
+Antigravity opens your browser to log in the first time the server connects.
+
 **Claude Code**
 
 ```sh

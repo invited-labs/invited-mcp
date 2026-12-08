@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "invited",
+  "displayName": "Invited",
+  "description": "Your AI profile. An AI profile is a profile about you that your AI assistants read. Its read-only tools return the facts you chose to share with Antigravity.",
+  "version": "1.0.0",
+  "logo": "assets/logo-400.png",
+  "suggestedPrompts": [
+    "Write my CV from my Invited profile",
+    "Plan this week's meals around the diet in my Invited profile",
+    "Suggest a workout plan that fits my Invited profile"
+  ],
+  "author": {
+    "name": "Invited Labs",
+    "email": "support@invited.you",
+    "url": "https://invited.you"
+  },
+  "homepage": "https://invited.you/mcp-and-cli",
+  "repository": "https://github.com/invited-labs/invited-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai profile",
+    "personal context",
+    "preferences",
+    "mcp"
+  ]
+}
