@@ -58,6 +58,14 @@ Then select **Authenticate** next to `invited` in the MCP Servers panel to log i
 gemini extensions install https://github.com/invited-labs/invited-mcp
 ```
 
+**Kimi Code** (`~/.kimi-code/mcp.json`)
+
+```json
+{ "mcpServers": { "invited": { "url": "https://invited.you/mcp" } } }
+```
+
+Then run `/mcp-config login invited` in Kimi Code to log in.
+
 **Kiro**
 
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=invited&config=%7B%22url%22%3A%22https%3A%2F%2Finvited.you%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
@@ -69,6 +77,14 @@ Or add it to `~/.kiro/settings/mcp.json`:
 ```
 
 This repository is also a Kiro power (`plugin.json`, `mcp.json` and `dev.kiro/`). To install it, open Powers in Kiro, choose Add Custom Power, then Import power from GitHub, and enter `https://github.com/invited-labs/invited-mcp`.
+
+**Manus**
+
+Open Connectors, choose Create, and add an MCP server by URL: `https://invited.you/mcp`.
+
+**v0**
+
+In a chat, open the **+** menu and select **MCPs**. Add a custom server with the URL `https://invited.you/mcp` and choose **OAuth**.
 
 **Claude and ChatGPT**: Invited is listed in [Claude's directory](https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ) and in [ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6ad28dc7ae04819198719af470f2f599).
 
