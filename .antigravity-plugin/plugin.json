@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "invited",
   "displayName": "Invited",
-  "description": "Your AI profile. An AI profile is a profile about you that your AI assistants read. Its read-only tools return the facts you chose to share with Antigravity.",
+  "description": "Your AI profile for every AI assistant. An AI profile is a profile about you that your AI assistants read. Its read-only tools return the facts you chose to share with Antigravity.",
   "version": "1.0.0",
   "logo": "assets/logo-400.png",
   "suggestedPrompts": [
