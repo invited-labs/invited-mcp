@@ -128,7 +128,7 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | MCP Server Spot | Live | [mcpserverspot.com/servers/invited](https://mcpserverspot.com/servers/invited) |
 | TensorBlock awesome-mcp-servers | Live | [Knowledge Management & Memory](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md) |
 | ToolSDK MCP Registry | Live | [`@toolsdk-remote/invited`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/knowledge-memory/invited.json) |
-| mcpservers.org | Live | [mcpservers.org/servers/iconised/invited-mcp](https://mcpservers.org/servers/iconised/invited-mcp) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/iconised/invited-mcp) |
+| mcpservers.org | Live | [mcpservers.org/servers/invited-labs/invited-mcp](https://mcpservers.org/servers/invited-labs/invited-mcp) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/invited-labs/invited-mcp) |
 | mcpcentral.io | Live | [mcpcentral.io/servers/you.invited/invited](https://mcpcentral.io/servers/you.invited/invited) |
 | PublicMCPs | Live | [publicmcps.com/servers/invited](https://publicmcps.com/servers/invited) |
 | L'Agora | Live | [lagora.dev/fiche/you.invited/invited](https://lagora.dev/fiche/you.invited/invited) |
