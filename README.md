@@ -133,6 +133,7 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | PublicMCPs | Live | [publicmcps.com/servers/invited](https://publicmcps.com/servers/invited) |
 | L'Agora | Live | [lagora.dev/fiche/you.invited/invited](https://lagora.dev/fiche/you.invited/invited) |
 | Feryn showcase | Live | [feryn.ee/en/showcase/mcp-you-invited-invited](https://feryn.ee/en/showcase/mcp-you-invited-invited) |
+| AppPage | Live | [apppage.net/ai/mcp/you.invited/invited](https://apppage.net/ai/mcp/you.invited/invited) |
 | best-of-mcp-servers | Approved | [tolkonepiu/best-of-mcp-servers#998](https://github.com/tolkonepiu/best-of-mcp-servers/pull/998) |
 | Launch MCP | Pending Review | [launchmcp.co](https://launchmcp.co) |
 | AgenticSkills | Pending Review | [agenticskills.io](https://agenticskills.io) |
