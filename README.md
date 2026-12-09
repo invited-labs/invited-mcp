@@ -128,13 +128,13 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | MCP Server Spot | Live | [mcpserverspot.com/servers/invited](https://mcpserverspot.com/servers/invited) |
 | TensorBlock awesome-mcp-servers | Live | [Knowledge Management & Memory](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md) |
 | ToolSDK MCP Registry | Live | [`@toolsdk-remote/invited`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/knowledge-memory/invited.json) |
+| mcpservers.org | Live | [mcpservers.org/servers/iconised/invited-mcp](https://mcpservers.org/servers/iconised/invited-mcp) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/iconised/invited-mcp) |
 | mcpcentral.io | Live | [mcpcentral.io/servers/you.invited/invited](https://mcpcentral.io/servers/you.invited/invited) |
 | PublicMCPs | Live | [publicmcps.com/servers/invited](https://publicmcps.com/servers/invited) |
 | L'Agora | Live | [lagora.dev/fiche/you.invited/invited](https://lagora.dev/fiche/you.invited/invited) |
 | Feryn showcase | Live | [feryn.ee/en/showcase/mcp-you-invited-invited](https://feryn.ee/en/showcase/mcp-you-invited-invited) |
 | best-of-mcp-servers | Approved | [tolkonepiu/best-of-mcp-servers#998](https://github.com/tolkonepiu/best-of-mcp-servers/pull/998) |
 | Launch MCP | Pending Review | [launchmcp.co](https://launchmcp.co) |
-| mcpservers.org | Pending Review | [mcpservers.org](https://mcpservers.org) |
 | AgenticSkills | Pending Review | [agenticskills.io](https://agenticskills.io) |
 | MCP Pub | Pending Review | [mcp.pub](https://mcp.pub) |
 | MCP Server Hub | Pending Review | [mcpserverhub.com](https://mcpserverhub.com) |
