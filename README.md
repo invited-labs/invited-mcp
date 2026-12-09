@@ -113,6 +113,9 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | Raycast (Model Context Protocol Registry extension) | Pending Review | [raycast/extensions#34501](https://github.com/raycast/extensions/pull/34501) |
 | Composio | Pending Review | |
 | Antigravity Marketplace | Pending Review | Plugin in this repository (`.antigravity-plugin/plugin.json`) |
+| Canva AI connectors | Pending Review | Interest form sent to Canva |
+| Kimi Code plugins | Pending Review | Request sent for the Curated plugins tab |
+| Manus connectors | Pending Review | Request sent for the connector directory |
 | Treg | Pending Review | [superdesigndev/treg#2310](https://github.com/superdesigndev/treg/pull/2310) |
 
 ### MCP registries and directories
@@ -125,6 +128,10 @@ Live means you can find Invited there now. Pending Review means it has been subm
 | MCP Server Spot | Live | [mcpserverspot.com/servers/invited](https://mcpserverspot.com/servers/invited) |
 | TensorBlock awesome-mcp-servers | Live | [Knowledge Management & Memory](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md) |
 | ToolSDK MCP Registry | Live | [`@toolsdk-remote/invited`](https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/knowledge-memory/invited.json) |
+| mcpcentral.io | Live | [mcpcentral.io/servers/you.invited/invited](https://mcpcentral.io/servers/you.invited/invited) |
+| PublicMCPs | Live | [publicmcps.com/servers/invited](https://publicmcps.com/servers/invited) |
+| L'Agora | Live | [lagora.dev/fiche/you.invited/invited](https://lagora.dev/fiche/you.invited/invited) |
+| Feryn showcase | Live | [feryn.ee/en/showcase/mcp-you-invited-invited](https://feryn.ee/en/showcase/mcp-you-invited-invited) |
 | best-of-mcp-servers | Approved | [tolkonepiu/best-of-mcp-servers#998](https://github.com/tolkonepiu/best-of-mcp-servers/pull/998) |
 | Launch MCP | Pending Review | [launchmcp.co](https://launchmcp.co) |
 | mcpservers.org | Pending Review | [mcpservers.org](https://mcpservers.org) |
