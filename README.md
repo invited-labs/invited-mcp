@@ -272,24 +272,27 @@ Live means you can find Invited there now. Approved means it has been accepted a
     <td align="center" width="16%"><a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad28dc7ae04819198719af470f2f599"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/chatgpt-dark.png"><img src="assets/logos/chatgpt.png" width="40" height="40" alt=""></picture><br><b>ChatGPT</b></a><br><sub>Plugin directory</sub></td>
     <td align="center" width="16%"><a href="https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ"><img src="assets/logos/claude.png" width="40" height="40" alt=""><br><b>Claude</b></a><br><sub>Connector directory</sub></td>
     <td align="center" width="16%"><a href="https://geminicli.com/extensions/?name=invited-labsinvited-mcp"><img src="assets/logos/geminicli.png" width="40" height="40" alt=""><br><b>Gemini CLI</b></a><br><sub>Extensions gallery</sub></td>
+    <td align="center" width="16%"><a href="https://rakazo.com/integrations/invited/"><img src="assets/logos/rakazo.png" width="40" height="40" alt=""><br><b>Rakazo</b></a><br><sub>Integrations</sub></td>
     <td align="center" width="16%"><a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=you.invited/invited"><img src="assets/logos/mcp.png" width="40" height="40" alt=""><br><b>MCP Registry</b></a><br><sub>you.invited/invited</sub></td>
     <td align="center" width="16%"><a href="https://github.com/mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-dark.png"><img src="assets/logos/github.png" width="40" height="40" alt=""></picture><br><b>GitHub MCP Registry</b></a><br><sub>Approved</sub></td>
-    <td align="center" width="16%"><a href="https://glama.ai/mcp/connectors/you.invited/invited"><img src="assets/logos/glama.png" width="40" height="40" alt=""><br><b>Glama</b></a><br><sub>Directory</sub></td>
   </tr>
   <tr>
+    <td align="center" width="16%"><a href="https://glama.ai/mcp/connectors/you.invited/invited"><img src="assets/logos/glama.png" width="40" height="40" alt=""><br><b>Glama</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://mcpservers.org/servers/invited-labs/invited-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/mcpservers-dark.png"><img src="assets/logos/mcpservers.png" width="40" height="40" alt=""></picture><br><b>mcpservers.org</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://mcptry.com/servers/you.invited/invited"><img src="assets/logos/mcptry.png" width="40" height="40" alt=""><br><b>mcptry</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://mcpserverspot.com/servers/invited"><img src="assets/logos/mcpserverspot.png" width="40" height="40" alt=""><br><b>MCP Server Spot</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://github.com/toolsdk-ai/toolsdk-mcp-registry/blob/main/packages/knowledge-memory/invited.json"><img src="assets/logos/toolsdk.png" width="40" height="40" alt=""><br><b>ToolSDK</b></a><br><sub>Registry</sub></td>
     <td align="center" width="16%"><a href="https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md"><img src="assets/logos/tensorblock.png" width="40" height="40" alt=""><br><b>TensorBlock</b></a><br><sub>Awesome list</sub></td>
-    <td align="center" width="16%"><a href="https://github.com/tolkonepiu/best-of-mcp-servers#knowledge--memory"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-dark.png"><img src="assets/logos/github.png" width="40" height="40" alt=""></picture><br><b>best-of-mcp-servers</b></a><br><sub>Awesome list</sub></td>
   </tr>
   <tr>
+    <td align="center" width="16%"><a href="https://github.com/tolkonepiu/best-of-mcp-servers#knowledge--memory"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-dark.png"><img src="assets/logos/github.png" width="40" height="40" alt=""></picture><br><b>best-of-mcp-servers</b></a><br><sub>Awesome list</sub></td>
     <td align="center" width="16%"><a href="https://mcphq.org/servers/invited/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/mcphq-dark.png"><img src="assets/logos/mcphq.png" width="40" height="40" alt=""></picture><br><b>mcpHQ</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://mcpcentral.io/servers/you.invited/invited"><img src="assets/logos/mcpcentral.png" width="40" height="40" alt=""><br><b>mcpcentral.io</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://publicmcps.com/servers/invited"><img src="assets/logos/publicmcps.png" width="40" height="40" alt=""><br><b>PublicMCPs</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://lagora.dev/fiche/you.invited/invited"><img src="assets/logos/lagora.png" width="40" height="40" alt=""><br><b>L'Agora</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://feryn.ee/en/showcase/mcp-you-invited-invited"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/feryn-dark.png"><img src="assets/logos/feryn.png" width="40" height="40" alt=""></picture><br><b>Feryn</b></a><br><sub>Directory</sub></td>
+  </tr>
+  <tr>
     <td align="center" width="16%"><a href="https://apppage.net/ai/mcp/you.invited/invited"><img src="assets/logos/apppage.png" width="40" height="40" alt=""><br><b>AppPage</b></a><br><sub>Directory</sub></td>
   </tr>
 </table>
@@ -322,7 +325,7 @@ Live means you can find Invited there now. Approved means it has been accepted a
 </details>
 
 <details>
-<summary><b>Directories and lists</b> (7)</summary>
+<summary><b>Directories and lists</b> (6)</summary>
 <br>
 
 | | Where | Submission |
@@ -333,7 +336,6 @@ Live means you can find Invited there now. Approved means it has been accepted a
 | <img src="assets/logos/mcpserverhub.png" width="20" height="20" alt=""> | MCP Server Hub | [mcpserverhub.com](https://mcpserverhub.com) |
 | <img src="assets/logos/toolhive.png" width="20" height="20" alt=""> | ToolHive catalog | [stacklok/toolhive-catalog#2142](https://github.com/stacklok/toolhive-catalog/issues/2142) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-dark.png"><img src="assets/logos/github.png" width="20" height="20" alt=""></picture> | awesome-remote-mcp-servers | [punkpeye/awesome-remote-mcp-servers#7329](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/7329) |
-| <img src="assets/logos/rakazo.png" width="20" height="20" alt=""> | Rakazo | [rakazo.com](https://rakazo.com) |
 
 </details>
 
