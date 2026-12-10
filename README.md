@@ -285,6 +285,7 @@ Live means you can find Invited there now. Approved means it has been accepted a
     <td align="center" width="16%"><a href="https://github.com/tolkonepiu/best-of-mcp-servers#knowledge--memory"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-dark.png"><img src="assets/logos/github.png" width="40" height="40" alt=""></picture><br><b>best-of-mcp-servers</b></a><br><sub>Awesome list</sub></td>
   </tr>
   <tr>
+    <td align="center" width="16%"><a href="https://mcphq.org/servers/invited/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/mcphq-dark.png"><img src="assets/logos/mcphq.png" width="40" height="40" alt=""></picture><br><b>mcpHQ</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://mcpcentral.io/servers/you.invited/invited"><img src="assets/logos/mcpcentral.png" width="40" height="40" alt=""><br><b>mcpcentral.io</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://publicmcps.com/servers/invited"><img src="assets/logos/publicmcps.png" width="40" height="40" alt=""><br><b>PublicMCPs</b></a><br><sub>Directory</sub></td>
     <td align="center" width="16%"><a href="https://lagora.dev/fiche/you.invited/invited"><img src="assets/logos/lagora.png" width="40" height="40" alt=""><br><b>L'Agora</b></a><br><sub>Directory</sub></td>
@@ -321,7 +322,7 @@ Live means you can find Invited there now. Approved means it has been accepted a
 </details>
 
 <details>
-<summary><b>Directories and lists</b> (8)</summary>
+<summary><b>Directories and lists</b> (7)</summary>
 <br>
 
 | | Where | Submission |
@@ -332,7 +333,6 @@ Live means you can find Invited there now. Approved means it has been accepted a
 | <img src="assets/logos/mcpserverhub.png" width="20" height="20" alt=""> | MCP Server Hub | [mcpserverhub.com](https://mcpserverhub.com) |
 | <img src="assets/logos/toolhive.png" width="20" height="20" alt=""> | ToolHive catalog | [stacklok/toolhive-catalog#2142](https://github.com/stacklok/toolhive-catalog/issues/2142) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-dark.png"><img src="assets/logos/github.png" width="20" height="20" alt=""></picture> | awesome-remote-mcp-servers | [punkpeye/awesome-remote-mcp-servers#7329](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/7329) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-dark.png"><img src="assets/logos/github.png" width="20" height="20" alt=""></picture> | mcpHQ awesome-mcp-servers | [mcpHQ/awesome-mcp-servers#1308](https://github.com/mcpHQ/awesome-mcp-servers/pull/1308) |
 | <img src="assets/logos/rakazo.png" width="20" height="20" alt=""> | Rakazo | [rakazo.com](https://rakazo.com) |
 
 </details>
